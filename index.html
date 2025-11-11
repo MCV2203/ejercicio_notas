@@ -4,25 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Notas</title>
-    <style>
-        table, tr, th, td {
-            border: 1px solid;
-            padding: 10px;
-            background-color: rgb(0, 255, 221);
-        }
-        td {
-            background-color: rgb(179, 252, 255);
-        }
-        th {
-            background-color: rgb(0, 195, 255);
-        }
-        .align {
-            text-align: right;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <h1>Evaluación de Alumno</h1>
+
     <table>
+      <tr>
+        <th>Alumno:</th>
+        <td class="fila">Marco Caballero Valenzuela</td>
+        <td rowspan="4">
+          <img src="images/foto.jpg" alt="foto alumno" width="160"/>
+        </td>
+      </tr>
+      <tr>
+        <th>Edad:</th>
+        <td class="fila">17 años</td>
+      </tr>
+      <tr>
+        <th>Curso:</th>
+        <td class="fila">SMX2</td>
+      </tr>
+      <tr>
+        <th>DNI:</th>
+        <td class="fila">23456787 C</td>
+      </tr>
+    </table>
+
+    <table>
+      <caption class="align2 container">
+        <strong>Notas del curso:</strong>
+      </caption>
       <thead>
         <tr>
           <th>Módulo</th>
@@ -43,7 +55,7 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
+          <td rowspan="7">Ausente</td>
         </tr>
         <tr>
           <th>M226</th>
@@ -52,7 +64,6 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
         </tr>
         <tr>
           <th>M1713</th>
@@ -61,7 +72,6 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
         </tr>
         <tr>
           <th>M1713</th>
@@ -70,7 +80,6 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
         </tr>
         <tr>
           <th>M1710</th>
@@ -79,7 +88,6 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
         </tr>
         <tr>
           <th>M0227</th>
@@ -88,7 +96,6 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
         </tr>
         <tr>
           <th>M0224</th>
@@ -97,13 +104,12 @@
           <td>10</td>
           <td>10</td>
           <td>10</td>
-          <td>Ausente</td>
         </tr>
       </tbody>
       <tfoot>
         <tr>
-            <td colspan="6" class="align"> Marco Caballero Valenzuela</td>
-            <td>@2025</td>
+          <td colspan="6" class="align">Marco Caballero Valenzuela</td>
+          <td>@2025</td>
         </tr>
       </tfoot>
     </table>

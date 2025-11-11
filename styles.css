@@ -1,0 +1,31 @@
+table,
+tr,
+th,
+td {
+  border: 1px solid;
+  padding: 7px;
+  background-color: rgb(0, 140, 255);
+  text-align: center;
+}
+td {
+  background-color: rgb(179, 255, 230);
+}
+th {
+  background-color: rgb(140, 251, 255);
+}
+.align {
+  text-align: right;
+}
+.align2 {
+  text-align: left;
+  font-size: 25px;
+  margin-top: 20px;
+}
+.fila {
+  width: 385px;
+}
+.container {
+  border: 1px solid;
+  background-color: rgb(140, 251, 255);
+  padding: 7px;
+}
